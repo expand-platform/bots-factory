@@ -1,0 +1,1338 @@
+{
+  "data": [
+    {
+      "id": 59,
+      "type": "skill",
+      "attributes": {
+        "name": "3D моделирование и визуализация",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 186,
+      "type": "skill",
+      "attributes": {
+        "name": "AI в дизайне",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 175,
+      "type": "skill",
+      "attributes": {
+        "name": "AI и машинное обучение",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 197,
+      "type": "skill",
+      "attributes": {
+        "name": "AI обработка текстов",
+        "group": {
+          "id": 7,
+          "name": "Работа с текстами"
+        }
+      }
+    },
+    {
+      "id": 191,
+      "type": "skill",
+      "attributes": {
+        "name": "AI синтез голоса",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 192,
+      "type": "skill",
+      "attributes": {
+        "name": "AI создание видео",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 185,
+      "type": "skill",
+      "attributes": {
+        "name": "AR и VR разработка",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 199,
+      "type": "skill",
+      "attributes": {
+        "name": "BI и аналитика данных",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "skill",
+      "attributes": {
+        "name": "C и C++",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "type": "skill",
+      "attributes": {
+        "name": "C#",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 78,
+      "type": "skill",
+      "attributes": {
+        "name": "CMS",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 181,
+      "type": "skill",
+      "attributes": {
+        "name": "DevOps",
+        "group": {
+          "id": 13,
+          "name": "Администрирование"
+        }
+      }
+    },
+    {
+      "id": 136,
+      "type": "skill",
+      "attributes": {
+        "name": "E-mail маркетинг",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 124,
+      "type": "skill",
+      "attributes": {
+        "name": "HTML и CSS верстка",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "type": "skill",
+      "attributes": {
+        "name": "Java",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "type": "skill",
+      "attributes": {
+        "name": "Javascript и Typescript",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "type": "skill",
+      "attributes": {
+        "name": "Linux и Unix",
+        "group": {
+          "id": 13,
+          "name": "Администрирование"
+        }
+      }
+    },
+    {
+      "id": 1,
+      "type": "skill",
+      "attributes": {
+        "name": "PHP",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 194,
+      "type": "skill",
+      "attributes": {
+        "name": "PR",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "type": "skill",
+      "attributes": {
+        "name": "Python",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 134,
+      "type": "skill",
+      "attributes": {
+        "name": "SEO-аудит сайтов",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 187,
+      "type": "skill",
+      "attributes": {
+        "name": "VR и AR дизайн",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "type": "skill",
+      "attributes": {
+        "name": "Windows",
+        "group": {
+          "id": 13,
+          "name": "Администрирование"
+        }
+      }
+    },
+    {
+      "id": 189,
+      "type": "skill",
+      "attributes": {
+        "name": "Автоматизация управления предприятием",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 39,
+      "type": "skill",
+      "attributes": {
+        "name": "Администрирование систем и сетей",
+        "group": {
+          "id": 13,
+          "name": "Администрирование"
+        }
+      }
+    },
+    {
+      "id": 79,
+      "type": "skill",
+      "attributes": {
+        "name": "Английский язык",
+        "group": {
+          "id": 14,
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": 91,
+      "type": "skill",
+      "attributes": {
+        "name": "Анимация",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 108,
+      "type": "skill",
+      "attributes": {
+        "name": "Архитектурные проекты",
+        "group": {
+          "id": 12,
+          "name": "Архитектура и инжиниринг"
+        }
+      }
+    },
+    {
+      "id": 113,
+      "type": "skill",
+      "attributes": {
+        "name": "Аудио и видео монтаж",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 86,
+      "type": "skill",
+      "attributes": {
+        "name": "Базы данных и SQL",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 41,
+      "type": "skill",
+      "attributes": {
+        "name": "Баннеры",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 149,
+      "type": "skill",
+      "attributes": {
+        "name": "Бухгалтерские услуги",
+        "group": {
+          "id": 11,
+          "name": "Аутсорсинг и консалтинг"
+        }
+      }
+    },
+    {
+      "id": 99,
+      "type": "skill",
+      "attributes": {
+        "name": "Веб-программирование",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 58,
+      "type": "skill",
+      "attributes": {
+        "name": "Векторная графика",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 144,
+      "type": "skill",
+      "attributes": {
+        "name": "Видеореклама",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 161,
+      "type": "skill",
+      "attributes": {
+        "name": "Видеосъемка",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 176,
+      "type": "skill",
+      "attributes": {
+        "name": "Встраиваемые системы и микроконтроллеры",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 183,
+      "type": "skill",
+      "attributes": {
+        "name": "Гибридные мобильные приложения",
+        "group": {
+          "id": 10,
+          "name": "Мобильные приложения"
+        }
+      }
+    },
+    {
+      "id": 103,
+      "type": "skill",
+      "attributes": {
+        "name": "Десктопные приложения",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 156,
+      "type": "skill",
+      "attributes": {
+        "name": "Дизайн визиток",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 132,
+      "type": "skill",
+      "attributes": {
+        "name": "Дизайн выставочных стендов",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 42,
+      "type": "skill",
+      "attributes": {
+        "name": "Дизайн интерфейсов (UI/UX)",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 106,
+      "type": "skill",
+      "attributes": {
+        "name": "Дизайн интерьеров",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 179,
+      "type": "skill",
+      "attributes": {
+        "name": "Дизайн мобильных приложений",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 198,
+      "type": "skill",
+      "attributes": {
+        "name": "Дизайн одежды",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 43,
+      "type": "skill",
+      "attributes": {
+        "name": "Дизайн сайтов",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 117,
+      "type": "skill",
+      "attributes": {
+        "name": "Дизайн упаковки и этикетки",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 141,
+      "type": "skill",
+      "attributes": {
+        "name": "Живопись и графика",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 93,
+      "type": "skill",
+      "attributes": {
+        "name": "Иконки и пиксельная графика",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 90,
+      "type": "skill",
+      "attributes": {
+        "name": "Иллюстрации и рисунки",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 148,
+      "type": "skill",
+      "attributes": {
+        "name": "Инжиниринг",
+        "group": {
+          "id": 12,
+          "name": "Архитектура и инжиниринг"
+        }
+      }
+    },
+    {
+      "id": 129,
+      "type": "skill",
+      "attributes": {
+        "name": "Интеграция платежных систем",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 68,
+      "type": "skill",
+      "attributes": {
+        "name": "Интернет-магазины и электронная коммерция",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 172,
+      "type": "skill",
+      "attributes": {
+        "name": "Инфографика",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 84,
+      "type": "skill",
+      "attributes": {
+        "name": "Испанский язык",
+        "group": {
+          "id": 14,
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": 65,
+      "type": "skill",
+      "attributes": {
+        "name": "Кибербезопасность и защита данных",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 154,
+      "type": "skill",
+      "attributes": {
+        "name": "Консалтинг",
+        "group": {
+          "id": 11,
+          "name": "Аутсорсинг и консалтинг"
+        }
+      }
+    },
+    {
+      "id": 190,
+      "type": "skill",
+      "attributes": {
+        "name": "Консультирование по AI",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 127,
+      "type": "skill",
+      "attributes": {
+        "name": "Контекстная реклама",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 104,
+      "type": "skill",
+      "attributes": {
+        "name": "Контент-менеджер",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 76,
+      "type": "skill",
+      "attributes": {
+        "name": "Копирайтинг",
+        "group": {
+          "id": 7,
+          "name": "Работа с текстами"
+        }
+      }
+    },
+    {
+      "id": 182,
+      "type": "skill",
+      "attributes": {
+        "name": "Криптовалюта и blockchain",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 107,
+      "type": "skill",
+      "attributes": {
+        "name": "Ландшафтные проекты и дизайн",
+        "group": {
+          "id": 12,
+          "name": "Архитектура и инжиниринг"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "type": "skill",
+      "attributes": {
+        "name": "Логотипы",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 157,
+      "type": "skill",
+      "attributes": {
+        "name": "Локализация ПО, сайтов и игр",
+        "group": {
+          "id": 14,
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": 94,
+      "type": "skill",
+      "attributes": {
+        "name": "Маркетинговые исследования",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 188,
+      "type": "skill",
+      "attributes": {
+        "name": "Машино- и приборостроение",
+        "group": {
+          "id": 12,
+          "name": "Архитектура и инжиниринг"
+        }
+      }
+    },
+    {
+      "id": 100,
+      "type": "skill",
+      "attributes": {
+        "name": "Музыка",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 38,
+      "type": "skill",
+      "attributes": {
+        "name": "Написание статей",
+        "group": {
+          "id": 7,
+          "name": "Работа с текстами"
+        }
+      }
+    },
+    {
+      "id": 163,
+      "type": "skill",
+      "attributes": {
+        "name": "Написание сценария",
+        "group": {
+          "id": 7,
+          "name": "Работа с текстами"
+        }
+      }
+    },
+    {
+      "id": 109,
+      "type": "skill",
+      "attributes": {
+        "name": "Наружная реклама",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 83,
+      "type": "skill",
+      "attributes": {
+        "name": "Настройка ПО и серверов",
+        "group": {
+          "id": 13,
+          "name": "Администрирование"
+        }
+      }
+    },
+    {
+      "id": 123,
+      "type": "skill",
+      "attributes": {
+        "name": "Нейминг и слоганы",
+        "group": {
+          "id": 7,
+          "name": "Работа с текстами"
+        }
+      }
+    },
+    {
+      "id": 80,
+      "type": "skill",
+      "attributes": {
+        "name": "Немецкий язык",
+        "group": {
+          "id": 14,
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": 102,
+      "type": "skill",
+      "attributes": {
+        "name": "Обработка аудио",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 101,
+      "type": "skill",
+      "attributes": {
+        "name": "Обработка видео",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 178,
+      "type": "skill",
+      "attributes": {
+        "name": "Обработка данных",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "type": "skill",
+      "attributes": {
+        "name": "Обработка фото",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 95,
+      "type": "skill",
+      "attributes": {
+        "name": "Обучение",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 151,
+      "type": "skill",
+      "attributes": {
+        "name": "Оформление страниц в социальных сетях",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 169,
+      "type": "skill",
+      "attributes": {
+        "name": "Парсинг данных",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 37,
+      "type": "skill",
+      "attributes": {
+        "name": "Перевод текстов",
+        "group": {
+          "id": 14,
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": 170,
+      "type": "skill",
+      "attributes": {
+        "name": "Поиск и сбор информации",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "type": "skill",
+      "attributes": {
+        "name": "Поисковое продвижение (SEO)",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 135,
+      "type": "skill",
+      "attributes": {
+        "name": "Поисковое управление репутацией (SERM)",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 184,
+      "type": "skill",
+      "attributes": {
+        "name": "Покупка ссылок",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 75,
+      "type": "skill",
+      "attributes": {
+        "name": "Полиграфический дизайн",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 195,
+      "type": "skill",
+      "attributes": {
+        "name": "Польский язык",
+        "group": {
+          "id": 14,
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": 64,
+      "type": "skill",
+      "attributes": {
+        "name": "Предметное проектирование",
+        "group": {
+          "id": 12,
+          "name": "Архитектура и инжиниринг"
+        }
+      }
+    },
+    {
+      "id": 164,
+      "type": "skill",
+      "attributes": {
+        "name": "Предметный дизайн",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 162,
+      "type": "skill",
+      "attributes": {
+        "name": "Продажи и генерация лидов",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 131,
+      "type": "skill",
+      "attributes": {
+        "name": "Продвижение в социальных сетях (SMM)",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 193,
+      "type": "skill",
+      "attributes": {
+        "name": "Продвижение приложений (ASO)",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 138,
+      "type": "skill",
+      "attributes": {
+        "name": "Публикация объявлений",
+        "group": {
+          "id": 7,
+          "name": "Работа с текстами"
+        }
+      }
+    },
+    {
+      "id": 171,
+      "type": "skill",
+      "attributes": {
+        "name": "Работа с клиентами",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 180,
+      "type": "skill",
+      "attributes": {
+        "name": "Разработка ботов",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 88,
+      "type": "skill",
+      "attributes": {
+        "name": "Разработка игр",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 121,
+      "type": "skill",
+      "attributes": {
+        "name": "Разработка под Android",
+        "group": {
+          "id": 10,
+          "name": "Мобильные приложения"
+        }
+      }
+    },
+    {
+      "id": 120,
+      "type": "skill",
+      "attributes": {
+        "name": "Разработка под iOS (iPhone и iPad)",
+        "group": {
+          "id": 10,
+          "name": "Мобильные приложения"
+        }
+      }
+    },
+    {
+      "id": 114,
+      "type": "skill",
+      "attributes": {
+        "name": "Разработка презентаций",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 152,
+      "type": "skill",
+      "attributes": {
+        "name": "Разработка шрифтов",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 168,
+      "type": "skill",
+      "attributes": {
+        "name": "Редактура и корректура текстов",
+        "group": {
+          "id": 7,
+          "name": "Работа с текстами"
+        }
+      }
+    },
+    {
+      "id": 133,
+      "type": "skill",
+      "attributes": {
+        "name": "Реклама в социальных медиа",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 159,
+      "type": "skill",
+      "attributes": {
+        "name": "Рекрутинг (HR)",
+        "group": {
+          "id": 11,
+          "name": "Аутсорсинг и консалтинг"
+        }
+      }
+    },
+    {
+      "id": 125,
+      "type": "skill",
+      "attributes": {
+        "name": "Рерайтинг",
+        "group": {
+          "id": 7,
+          "name": "Работа с текстами"
+        }
+      }
+    },
+    {
+      "id": 96,
+      "type": "skill",
+      "attributes": {
+        "name": "Создание сайта под ключ",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 45,
+      "type": "skill",
+      "attributes": {
+        "name": "Сопровождение сайтов",
+        "group": {
+          "id": 6,
+          "name": "Услуги"
+        }
+      }
+    },
+    {
+      "id": 140,
+      "type": "skill",
+      "attributes": {
+        "name": "Стихи, песни, проза",
+        "group": {
+          "id": 7,
+          "name": "Работа с текстами"
+        }
+      }
+    },
+    {
+      "id": 57,
+      "type": "skill",
+      "attributes": {
+        "name": "Тестирование и QA",
+        "group": {
+          "id": 1,
+          "name": "Программирование"
+        }
+      }
+    },
+    {
+      "id": 97,
+      "type": "skill",
+      "attributes": {
+        "name": "Техническая документация",
+        "group": {
+          "id": 7,
+          "name": "Работа с текстами"
+        }
+      }
+    },
+    {
+      "id": 145,
+      "type": "skill",
+      "attributes": {
+        "name": "Тизерная реклама",
+        "group": {
+          "id": 9,
+          "name": "Продвижение"
+        }
+      }
+    },
+    {
+      "id": 122,
+      "type": "skill",
+      "attributes": {
+        "name": "Транскрибация",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 196,
+      "type": "skill",
+      "attributes": {
+        "name": "Украинский язык",
+        "group": {
+          "id": 14,
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": 150,
+      "type": "skill",
+      "attributes": {
+        "name": "Управление клиентами и CRM",
+        "group": {
+          "id": 11,
+          "name": "Аутсорсинг и консалтинг"
+        }
+      }
+    },
+    {
+      "id": 89,
+      "type": "skill",
+      "attributes": {
+        "name": "Управление проектами",
+        "group": {
+          "id": 11,
+          "name": "Аутсорсинг и консалтинг"
+        }
+      }
+    },
+    {
+      "id": 143,
+      "type": "skill",
+      "attributes": {
+        "name": "Услуги диктора",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 77,
+      "type": "skill",
+      "attributes": {
+        "name": "Фирменный стиль",
+        "group": {
+          "id": 2,
+          "name": "Дизайн и арт"
+        }
+      }
+    },
+    {
+      "id": 139,
+      "type": "skill",
+      "attributes": {
+        "name": "Фотосъемка",
+        "group": {
+          "id": 8,
+          "name": "Фото, аудио и видео"
+        }
+      }
+    },
+    {
+      "id": 158,
+      "type": "skill",
+      "attributes": {
+        "name": "Французский язык",
+        "group": {
+          "id": 14,
+          "name": "Переводы"
+        }
+      }
+    },
+    {
+      "id": 147,
+      "type": "skill",
+      "attributes": {
+        "name": "Чертежи и схемы",
+        "group": {
+          "id": 12,
+          "name": "Архитектура и инжиниринг"
+        }
+      }
+    },
+    {
+      "id": 153,
+      "type": "skill",
+      "attributes": {
+        "name": "Юридические услуги",
+        "group": {
+          "id": 11,
+          "name": "Аутсорсинг и консалтинг"
+        }
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.freelancehunt.com/v2/skills"
+  }
+}

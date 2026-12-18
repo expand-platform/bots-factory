@@ -1,0 +1,20 @@
+from dataclasses import dataclass
+from typing import Callable, Union
+
+@dataclass
+class FieldConfig:
+    display_name: str
+    unit: str = ""
+    format_func: Callable[[Union[str, int, float, bool]], str] = lambda x: str(x)
+
+
+FIELDS = {
+    "priceCur": FieldConfig("ціна", "грн"),
+    "priceWithDiscount": FieldConfig("ціна зі знижкою", "грн"),
+    "priceSrp": FieldConfig("рекомендована роздрібна ціна", "грн"),
+    "isHidden": FieldConfig(
+        "наявність",
+        "",
+        lambda v: "Є в наявності" if v is False else "Немає в наявності"
+    ),
+}

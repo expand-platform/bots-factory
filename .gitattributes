@@ -1,0 +1,4 @@
+entrypoint.sh text eol=lf
+docker-compose.yml text eol=lf
+docker-compose.prod.yml text eol=lf
+deploy/oci/* text eol=lf

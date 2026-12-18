@@ -1,0 +1,39 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Debug main.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        // {
+        //     "name": "Python: Current File",
+        //     "type": "debugpy",
+        //     "request": "launch",
+        //     "program": "${file}",
+        //     "console": "integratedTerminal",
+        //     "justMyCode": true
+        // },
+        // {
+        //     "name": "Python: Debug as Module",
+        //     "type": "debugpy",
+        //     "request": "launch",
+        //     "module": "pytest",
+        //     "console": "integratedTerminal",
+        //     "justMyCode": true,
+        //     "args": []
+        // },
+        // {
+        //     "name": "Python: Attach",
+        //     "type": "debugpy",
+        //     "request": "attach",
+        //     "connect": {
+        //         "host": "localhost",
+        //         "port": 5678
+        //     }
+        // }
+    ]
+}

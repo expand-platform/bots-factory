@@ -1,0 +1,56 @@
+{
+  "data": {
+    "id": 299172,
+    "type": "project",
+    "attributes": {
+      "name": "Project with bids",
+      "description": "Need to update several articles in the knowledge base: screenshots in all languages and a couple of dozen small text edits. I will describe everything in the workspace. Looking for basic HTML knowledge.",
+      "description_html": "<p>Need to update several articles in the knowledge base: screenshots in all languages and a couple of dozen small text edits. I will describe everything in the workspace. Looking for basic <strong>HTML knowledge</strong>.</p>",
+      "skills": [{ "id": 56, "name": "1C" }],
+      "status": { "id": 11, "name": "Open for proposals" },
+      "budget": { "amount": 2300, "currency": "UAH" },
+      "bid_count": 2,
+      "is_remote_job": false,
+      "is_premium": false,
+      "is_only_for_plus": false,
+      "location": null,
+      "safe_type": "employer",
+      "is_personal": null,
+      "employer": {
+        "id": 38444,
+        "type": "employer",
+        "login": "jeweller",
+        "first_name": "Oleg",
+        "last_name": "V.",
+        "avatar": {
+          "small": {
+            "url": "https://content.freelancehunt.com/profile/photo/50/jeweller.png",
+            "width": 50,
+            "height": 50
+          },
+          "large": {
+            "url": "https://content.freelancehunt.com/profile/photo/225/jeweller.png",
+            "width": 255,
+            "height": 255
+          }
+        },
+        "self": "https://api.freelancehunt.com/v2/employers/38444"
+      },
+      "freelancer": null,
+      "updates": [],
+      "published_at": "2018-04-15T23:44:05+03:00",
+      "expired_at": "2018-04-20T21:18:13+03:00"
+    },
+    "links": {
+      "self": {
+        "api": "https://api.freelancehunt.com/v2/projects/299172",
+        "web": "https://freelancehunt.com/project/project-with-bids/299172.html"
+      },
+      "comments": "https://api.freelancehunt.com/v2/projects/299172/comments",
+      "bids": "https://api.freelancehunt.com/v2/projects/299172/bids"
+    }
+  },
+  "links": {
+    "self": "https://api.freelancehunt.com/v2/projects/299172"
+  }
+}

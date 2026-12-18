@@ -1,0 +1,60 @@
+{
+  "data": [
+    {
+      "id": 299165,
+      "type": "project",
+      "attributes": {
+        "name": "Looking for Full stack developer",
+        "description": "Backend must be PHP like Yii or Laravel.",
+        "description_html": "<p>Backend must be PHP like Yii or Laravel.</p>",
+        "skills": [{ "id": 56, "name": "1C" }],
+        "status": { "id": 11, "name": "Open for proposals" },
+        "budget": { "amount": 2300, "currency": "UAH" },
+        "bid_count": 1,
+        "is_remote_job": false,
+        "is_premium": false,
+        "is_only_for_plus": false,
+        "location": null,
+        "safe_type": "employer",
+        "is_personal": null,
+        "employer": {
+          "id": 23476,
+          "type": "employer",
+          "login": "hello-world",
+          "first_name": "Михаил",
+          "last_name": "К.",
+          "avatar": {
+            "small": {
+              "url": "https://content.freelancehunt.com/profile/photo/50/hello-world.png",
+              "width": 50,
+              "height": 50
+            },
+            "large": {
+              "url": "https://content.freelancehunt.com/profile/photo/225/hello-world.png",
+              "width": 255,
+              "height": 255
+            }
+          },
+          "self": "https://api.freelancehunt.com/v2/employers/23476"
+        },
+        "freelancer": null,
+        "updates": [],
+        "published_at": "2019-03-25T19:51:53+02:00",
+        "expired_at": "2019-04-01T16:51:53+03:00"
+      },
+      "links": {
+        "self": {
+          "api": "https://api.freelancehunt.com/v2/projects/299165",
+          "web": "https://freelancehunt.com/project/looking-for-full-stack-developer/299165.html"
+        },
+        "comments": "https://api.freelancehunt.com/v2/projects/299165/comments",
+        "bids": "https://api.freelancehunt.com/v2/projects/299165/bids"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.freelancehunt.com/v2/projects",
+    "next": "https://api.freelancehunt.com/v2/projects?page[number]=2",
+    "last": "https://api.freelancehunt.com/v2/projects?page[number]=10"
+  }
+}

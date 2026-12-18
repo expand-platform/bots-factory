@@ -1,0 +1,5 @@
+deploy/oci/*.sh text eol=lf
+deploy/oci/*.rules text eol=lf
+deploy/oci/*.yaml text eol=lf
+.github/workflows/*.yml text eol=lf
+docker-compose.prod.yml text eol=lf

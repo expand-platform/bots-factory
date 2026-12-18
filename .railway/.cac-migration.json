@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "environmentId": "d884b956-7c8b-4fe7-86b8-58efc1a70caa",
+  "environmentName": "production",
+  "createdAt": "2026-12-18T09:57:12.537141500+00:00",
+  "services": [
+    {
+      "serviceId": "1ca03059-326b-450c-af75-0139c046f7ca",
+      "serviceName": "sport-home-bot",
+      "railwayConfigFile": ""
+    }
+  ]
+}

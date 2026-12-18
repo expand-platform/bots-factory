@@ -1,0 +1,87 @@
+node_modules/
+
+# custom files
+Makefile
+railway-old.json
+md/
+
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+local_settings.py
+.env
+.env.prod
+.env.dev
+*.sqlite3
+*.db
+media/
+!static/media
+staticfiles/
+.DS_Store
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# backups
+backup/
+
+# VS Code
+.vscode/
+
+# Python
+*.pyo
+*.pyd
+*.pdb
+
+# MacOS
+*.DS_Store
+
+# Windows
+Thumbs.db
+
+# Migrations
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# Test & Reports
+junit.xml
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# Pytest
+.pytest_cache/
+
+# celery
+celerybeat-schedule
+celerybeat.pid
+
+# Sphinx
+docs/_build/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# *.md
+*.pem
+md/
+docs/
